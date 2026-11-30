@@ -1,10 +1,14 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
     <style name="Base.Theme.CleanEnergies" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="background"> @color/white   </item>
-
+        <item name="android:windowBackground">@color/white</item>
     </style>
-    <style name="Theme.CleanEnergies.ActionBar" parent="Theme.Material3.DayNight">
+
+    <style name="Theme.CleanEnergies" parent="Base.Theme.CleanEnergies" />
+
+    <style name="Theme.CleanLogin" parent="Theme.CleanEnergies" />
+
+    <style name="Theme.CleanLanding" parent="Theme.Material3.DayNight">
+        <item name="android:windowBackground">@color/white</item>
         <item name="actionBarStyle">@style/CleanEnergiesActionBar</item>
         <item name="windowActionBarOverlay">true</item>
     </style>
@@ -17,6 +21,4 @@
         <item name="elevation">0dp</item>
         <item name="android:elevation">0dp</item>
     </style>
-
-    <style name="Theme.CleanEnergies" parent="Base.Theme.CleanEnergies" />
 </resources>

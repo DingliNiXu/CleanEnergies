@@ -1,4 +1,7 @@
 <resources>
     <string name="app_name">CleanEnergies</string>
     <string name="slogan">El planeta no se destruye solo</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
 </resources>

@@ -12,15 +12,21 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.CleanEnergies">
         <activity
-            android:name=".MainActivity"
+            android:name=".CleanLogin"
             android:exported="true"
+            android:theme="@style/Theme.CleanLogin"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".CleanLanding"
+            android:exported="false"
+            android:label="@string/app_name"
+            android:parentActivityName=".CleanLogin"
+            android:theme="@style/Theme.CleanLanding" />
     </application>
 
 </manifest>
